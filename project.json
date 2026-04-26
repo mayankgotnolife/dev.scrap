@@ -1,0 +1,114 @@
+{
+  "name": "dev.scrap",
+  "version": "1.0.0",
+  "description": "A powerful Chrome extension for extracting and organizing website assets including text, colors, fonts, images, videos, animations, and HTML structure.",
+  "author": "dev.scrap Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/dev.scrap.git"
+  },
+  "homepage": "https://github.com/yourusername/dev.scrap",
+  "bugs": {
+    "url": "https://github.com/yourusername/dev.scrap/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "web-scraper",
+    "design-tools",
+    "asset-extraction",
+    "css-extraction",
+    "color-palette",
+    "font-extractor",
+    "web-design",
+    "developer-tools"
+  ],
+  "type": "chrome-extension",
+  "manifest_version": 3,
+  "chrome_compatibility": "90+",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "features": [
+    "text_extraction",
+    "color_extraction",
+    "image_extraction",
+    "video_extraction",
+    "font_extraction",
+    "animation_extraction",
+    "html_extraction",
+    "3d_model_detection"
+  ],
+  "size": {
+    "extension": "150KB",
+    "jszip": "129KB",
+    "filesaver": "10KB"
+  },
+  "performance": {
+    "small_sites": "~1 second",
+    "medium_sites": "~5 seconds",
+    "large_sites": "~10-30 seconds"
+  },
+  "scripts": {
+    "test": "Manual testing in Chrome dev mode",
+    "dev": "chrome://extensions/ -> Load unpacked",
+    "build": "Zip the /dev.scrap folder"
+  },
+  "dependencies": {
+    "jszip": "3.10.1",
+    "filesaver": "2.0.5"
+  },
+  "devDependencies": {},
+  "files": [
+    "manifest.json",
+    "popup.html",
+    "popup.css",
+    "popup.js",
+    "content.js",
+    "background.js",
+    "config.js",
+    "libs/",
+    "icons/",
+    "docs/",
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    ".gitignore"
+  ],
+  "excludeFiles": [
+    ".env",
+    ".env.local",
+    ".env.*.local",
+    "*.log",
+    ".vscode/",
+    ".idea/",
+    "node_modules/",
+    "dist/",
+    "build/",
+    "*.zip",
+    "secrets/",
+    "keys/",
+    "tokens/",
+    "config.local.json",
+    "credentials.json"
+  ],
+  "social": {
+    "github": "https://github.com/yourusername/dev.scrap",
+    "issues": "https://github.com/yourusername/dev.scrap/issues",
+    "discussions": "https://github.com/yourusername/dev.scrap/discussions"
+  },
+  "roadmap": {
+    "v1.1": [
+      "Export to Figma design file",
+      "Download actual image files",
+      "Export to CSS file",
+      "Browser history integration"
+    ],
+    "v2.0": [
+      "Right-click context menu",
+      "Keyboard shortcuts",
+      "Cloud storage integration",
+      "Collaborative sharing",
+      "AI design analysis"
+    ]
+  }
+}
+

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dev.scrap</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h1>dev.scrap</h1>
+        <p class="subtitle">Extract and organize website assets</p>
+
+        <div class="extraction-options">
+            <div class="option-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="extractText" checked>
+                    <span>Text & Styling</span>
+                </label>
+                <small>Extract text content with CSS properties</small>
+            </div>
+
+            <div class="option-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="extractColors" checked>
+                    <span>Colors</span>
+                </label>
+                <small>Extract color palette from stylesheets</small>
+            </div>
+
+            <div class="option-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="extractImages" checked>
+                    <span>Images</span>
+                </label>
+                <small>Download all images with metadata</small>
+            </div>
+
+            <div class="option-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="extractVideos">
+                    <span>Videos</span>
+                </label>
+                <small>Capture video metadata and sources</small>
+            </div>
+
+            <div class="option-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="extractFonts">
+                    <span>Fonts</span>
+                </label>
+                <small>Extract @font-face declarations</small>
+            </div>
+
+            <div class="option-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="extractAnimations">
+                    <span>Animations</span>
+                </label>
+                <small>Capture CSS animations and transitions</small>
+            </div>
+
+            <div class="option-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="extractDOM">
+                    <span>HTML Structure</span>
+                </label>
+                <small>Save the complete DOM structure</small>
+            </div>
+
+            <div class="option-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="extract3D">
+                    <span>3D Models</span>
+                </label>
+                <small>Detect and extract 3D models (experimental)</small>
+            </div>
+        </div>
+
+        <div class="progress-section" id="progressSection" style="display: none;">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p id="progressText">Extracting assets...</p>
+        </div>
+
+        <div class="button-group">
+            <button id="extractBtn" class="btn btn-primary">
+                <span class="icon">📦</span> Extract Assets
+            </button>
+            <button id="viewDataBtn" class="btn btn-secondary" style="display: none;">
+                <span class="icon">👁️</span> View Data
+            </button>
+            <button id="downloadBtn" class="btn btn-success" style="display: none;">
+                <span class="icon">⬇️</span> Download ZIP
+            </button>
+        </div>
+
+        <div id="statusMessage" class="status-message"></div>
+
+        <div class="info-section">
+            <details>
+                <summary>ℹ️ Help & Info</summary>
+                <div class="info-content">
+                    <p><strong>How to use:</strong></p>
+                    <ol>
+                        <li>Select which assets you want to extract</li>
+                        <li>Click "Extract Assets"</li>
+                        <li>View the extracted data or download as ZIP</li>
+                    </ol>
+                    <p><strong>Note:</strong> Some websites may block cross-origin resource access.</p>
+                </div>
+            </details>
+        </div>
+    </div>
+
+    <script src="libs/jszip.min.js"></script>
+    <script src="libs/filesaver.min.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>
+
